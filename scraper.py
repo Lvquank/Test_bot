@@ -91,7 +91,7 @@ def fetch_all_articles() -> list[dict]:
     params = {"per_page": PER_PAGE, "page": 1}
 
     while url:
-        logger.info("Fetching articles page %d …", params.get("page", "?"))
+        logger.info("Fetching articles page %s …", params.get("page", "next"))
         resp = requests.get(url, params=params, timeout=30)
         resp.raise_for_status()
         data = resp.json()
