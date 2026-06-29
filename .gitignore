@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+articles/
+article_state.json
+upload_state.json
+assistant_info.json
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
